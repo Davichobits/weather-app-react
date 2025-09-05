@@ -35,5 +35,5 @@
 }
 
 body{
-  @apply bg-Neutral-900 text-Neutral-0 font-Bricolage-Grotesque
+  @apply bg-Neutral-900 text-Neutral-0 font-DM-Sans flex justify-center
 }
